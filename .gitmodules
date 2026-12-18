@@ -1414,6 +1414,10 @@
 	path = extensions/dogxi-theme
 	url = https://github.com/dogxii/dogxi-theme-zed.git
 
+[submodule "extensions/domain-lang"]
+	path = extensions/domain-lang
+	url = https://github.com/hlangjian/domain-lang.git
+
 [submodule "extensions/donna"]
 	path = extensions/donna
 	url = https://github.com/NikolasSkyl/donna-zed
